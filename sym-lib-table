@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MiniInverter")(type "KiCad")(uri "${KIPRJMOD}/MiniInverter.kicad_sym")(options "")(descr "Project symbols: EGS002 module, Myrra 44121"))
+)
